@@ -8,6 +8,11 @@
 <li>💻 &nbsp; Responsive By CSS and Property Animation With JavaScript</li>
 <li>🚀 &nbsp; Creative Field Design You Never see Before</li>
 </ul>
+<br />
+<div align="center">
+    <a href="https://projects-liart-gamma.vercel.app/"><strong>Explore My Website  »</strong></a><br>
+    <a href="https://projects-liart-gamma.vercel.app/"><strong>Portfolio  »</strong></a>
+</div>
 <h2>🛠️ Tech Stack Badges</h2>
 <h3>Version Control</h3>
 <span><img src="https://img.shields.io/badge/-Git-05122A?style=flat&logo=git" alt="Git">&nbsp;
@@ -19,6 +24,9 @@
  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" width="80">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" width="60">
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" width="40">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 </span>
 <h3>Data Science Library</h3><span>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" width="80">
