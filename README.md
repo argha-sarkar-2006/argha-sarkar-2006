@@ -22,7 +22,7 @@
 <br />
 <div align="center">
     <a href="https://hero-portfolio-gc2kerxgo-argha-sarkar-2006s-projects.vercel.app/"><strong>Explore My Website  »</strong></a><br>
-    <a href="https://hero-portfolio-gc2kerxgo-argha-sarkar-2006s-projects.vercel.app/><strong>Portfolio  »</strong></a>
+    <a href="https://hero-portfolio-gc2kerxgo-argha-sarkar-2006s-projects.vercel.app/"><strong>Portfolio  »</strong></a>
 </div>
 <h2>🛠️ Tech Stack Badges</h2>
 <h3>Version Control</h3>
